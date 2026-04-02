@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Changing</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: black;
+        }
+        #parent{
+            height: 100vh;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+        }
+        button{
+            padding: 10px;
+            border-radius: 10px;
+            color: white;
+        }
+        h1{
+            color: white;
+            text-align: center;
+        }
+        
+    </style>
+</head>
+<body>
+        <div id="parent">
+            <h1>Click Here!</h1>
+            <button id="red" style="background-color: red;">Red</button>
+            <button id="blue" style="background-color: blue;">Blue</button>
+            <button id="green" style="background-color: green;">Green</button>
+            <button id="pink" style="background-color: pink;">Pink</button>
+            <button id="orange" style="background-color: orange;">Orange</button>
+        </div>
+        
+</body>
+<script src="script.js"></script>
+</html>
